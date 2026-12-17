@@ -52,6 +52,9 @@ The project uses the Indian Liver Patient Dataset, containing 583 patient record
 
 The model demonstrates better classification performance for Class 1 than Class 2, indicating scope for improvement in identifying the minority class.
 
+<img width="1627" height="1003" alt="image" src="https://github.com/user-attachments/assets/2eedce4a-0930-49f0-8c01-f5884bf6af90" />
+
+
 ## Key Learnings
 - Understanding the application of machine learning in healthcare.
 - Working with clinical and biochemical datasets.
